@@ -24,6 +24,20 @@ const stats = [
         </div>
       ))}
     </div>
+
+    <div class="fade-in" style="margin-top: 5rem; text-align: center;">
+      <h3 style="font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #b89b64; margin-bottom: 2.5rem;">Awards &amp; Recognition</h3>
+      <div class="awards-grid">
+        <figure class="award-card">
+          <img src="/assets/images/awards/justdial-users-choice-2026.jpeg" alt="Justdial Users' Choice 2026 award for Fensterbau Windoors" loading="lazy" />
+          <figcaption>Justdial Users' Choice 2026</figcaption>
+        </figure>
+        <figure class="award-card">
+          <img src="/assets/images/awards/justdial-trusted-business.jpeg" alt="Justdial Trusted Business award for Fensterbau Windoors, Bicholi Road" loading="lazy" />
+          <figcaption>Justdial Trusted Business</figcaption>
+        </figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -45,5 +59,32 @@ const stats = [
       grid-template-columns: 1fr;
       gap: 2rem;
     }
+  }
+
+  .awards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .award-card {
+    margin: 0;
+    flex: 0 1 320px;
+  }
+
+  .award-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #b89b64;
+  }
+
+  .award-card figcaption {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #8a7968;
   }
 </style>
