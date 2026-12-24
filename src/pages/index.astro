@@ -10,7 +10,6 @@ import About from '../components/About.astro';
 import QuoteStrip from '../components/QuoteStrip.astro';
 import Contact from '../components/Contact.astro';
 import Footer from '../components/Footer.astro';
-import SectionDivider from '../components/SectionDivider.astro';
 
 const verandahProducts = [
   { image: '/assets/images/tiltsync.jpeg', name: 'TiltSync', description: 'Innovative tilt and turn pergola system with synchronized motorized control for perfect outdoor ambiance.' },
@@ -30,25 +29,25 @@ const glazingProducts = [
 ];
 
 const horizontalVideos = [
-  { src: '/assets/videos/h1.mp4', label: 'Installation Process' },
-  { src: '/assets/videos/h2.mp4', label: 'Product Demo' },
-  { src: '/assets/videos/h3.mp4', label: 'Engineering Detail' },
-  { src: '/assets/videos/h4.mp4', label: 'Showroom Tour' },
-  { src: '/assets/videos/h5.mp4', label: 'Quality Testing' },
+  { src: '/assets/videos/h1.mp4', poster: '/assets/posters/h1.jpg', label: 'Outdoor Louvered Pergola' },
+  { src: '/assets/videos/h2.mp4', poster: '/assets/posters/h2.jpg', label: 'Signature Outdoor Living' },
+  { src: '/assets/videos/h3.mp4', poster: '/assets/posters/h3.jpg', label: 'Zip Screen Balcony' },
+  { src: '/assets/videos/h4.mp4', poster: '/assets/posters/h4.jpg', label: 'Free-Standing Louvered Pergola' },
+  { src: '/assets/videos/h5.mp4', poster: '/assets/posters/h5.jpg', label: 'Glass Conservatory' },
 ];
 
 const verticalVideos = [
-  { src: '/assets/videos/vertical-glide-up.mp4', label: 'Vertical Glide Up' },
-  { src: '/assets/videos/slide-and-stack.mp4', label: 'Slide & Stack' },
-  { src: '/assets/videos/vertical-folding-window.mp4', label: 'Vertical Folding Up Window' },
-  { src: '/assets/videos/vertical-glide-up-window.mp4', label: 'Vertical Glide Up Window' },
-  { src: '/assets/videos/vertical-glide-up-villa.mp4', label: 'Vertical Glide Up' },
+  { src: '/assets/videos/vertical-glide-up.mp4', poster: '/assets/posters/vertical-glide-up.jpg', label: 'Vertical Glide Up' },
+  { src: '/assets/videos/slide-and-stack.mp4', poster: '/assets/posters/slide-and-stack.jpg', label: 'Slide & Stack' },
+  { src: '/assets/videos/vertical-folding-window.mp4', poster: '/assets/posters/vertical-folding-window.jpg', label: 'Vertical Folding Up Window' },
+  { src: '/assets/videos/vertical-glide-up-window.mp4', poster: '/assets/posters/vertical-glide-up-window.jpg', label: 'Vertical Glide Up Window' },
+  { src: '/assets/videos/vertical-glide-up-villa.mp4', poster: '/assets/posters/vertical-glide-up-villa.jpg', label: 'Vertical Glide Up' },
 ];
 
 const pergolaVideos = [
-  { src: '/assets/pergolas/tilt-turn-pergola.mp4', label: 'Tilt & Turn Pergolas' },
-  { src: '/assets/pergolas/zip-shade-tilt-turn-pergola.mp4', label: 'Zip Shades & Tilt & Turn Pergolas' },
-  { src: '/assets/pergolas/retractable-pergola.mp4', label: 'Retractable Pergolas' },
+  { src: '/assets/pergolas/tilt-turn-pergola.mp4', poster: '/assets/posters/tilt-turn-pergola.jpg', label: 'Tilt & Turn Pergolas' },
+  { src: '/assets/pergolas/zip-shade-tilt-turn-pergola.mp4', poster: '/assets/posters/zip-shade-tilt-turn-pergola.jpg', label: 'Zip Shades & Tilt & Turn Pergolas' },
+  { src: '/assets/pergolas/retractable-pergola.mp4', poster: '/assets/posters/retractable-pergola.jpg', label: 'Retractable Pergolas' },
 ];
 ---
 
@@ -63,25 +62,18 @@ const pergolaVideos = [
     products={verandahProducts}
   />
 
-  <SectionDivider />
-
   <VideoCarousel
     id="h-videos"
     title="Craftsmanship in Motion"
     subtitle="Watch our precision engineering come to life"
     videos={horizontalVideos}
     orientation="horizontal"
+    theme="dark"
   />
-
-  <SectionDivider />
 
   <FeatureHighlight />
 
-  <SectionDivider />
-
   <GlassCollection />
-
-  <SectionDivider />
 
   <VideoCarousel
     id="v-videos"
@@ -89,9 +81,8 @@ const pergolaVideos = [
     subtitle="Experience Fensterbau Windoors through a different lens"
     videos={verticalVideos}
     orientation="vertical"
+    theme="dark"
   />
-
-  <SectionDivider />
 
   <ProductCarousel
     id="glazing"
@@ -100,17 +91,14 @@ const pergolaVideos = [
     products={glazingProducts}
   />
 
-  <SectionDivider />
-
   <VideoCarousel
     id="pergola-videos"
     title="The Pergola Collection"
     subtitle="Outdoor living redefined with motorized louvered pergolas"
     videos={pergolaVideos}
     orientation="vertical"
+    theme="sand"
   />
-
-  <SectionDivider />
 
   <About />
   <QuoteStrip />

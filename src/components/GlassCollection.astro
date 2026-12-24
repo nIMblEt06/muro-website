@@ -11,49 +11,49 @@ const glassProducts = [
 ];
 ---
 
-<section id="glass" style="padding: 5rem 0;">
+<section id="glass" class="section section-sand">
   <div class="fw-container">
-    <div style="text-align: center; margin-bottom: 4rem;" class="fade-in">
-      <h2 class="section-title" style="margin-bottom: 1.5rem;">The Glass Collection</h2>
-      <p style="font-size: 0.95rem; color: #8a7968; letter-spacing: 0.05em; max-width: 700px; margin: 0 auto 3rem;">
-        Exquisite decorative glass solutions with artistic expression
-      </p>
+    <div class="section-head">
+      <h2 class="section-title">The Glass Collection</h2>
+      <p class="section-sub">Exquisite decorative glass solutions with artistic expression</p>
 
-      <div id="glass-filters" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
-        <button class="filter-tab active" data-filter="all">All</button>
-        <button class="filter-tab" data-filter="fabric">Fabric Laminated</button>
-        <button class="filter-tab" data-filter="polymer">Polymer Mesh</button>
-        <button class="filter-tab" data-filter="metal">Metal Mesh</button>
+      <div id="glass-filters" class="filter-tabs" role="group" aria-label="Filter glass by material">
+        <button class="filter-tab active" type="button" data-filter="all">All</button>
+        <button class="filter-tab" type="button" data-filter="fabric">Fabric Laminated</button>
+        <button class="filter-tab" type="button" data-filter="polymer">Polymer Mesh</button>
+        <button class="filter-tab" type="button" data-filter="metal">Metal Mesh</button>
       </div>
     </div>
 
-    <div style="display: flex; align-items: center; gap: 1rem;" class="fade-in">
-      <button class="carousel-nav" onclick="scrollCarousel('glass-track', -1)" aria-label="Previous">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    <div class="carousel-wrap">
+      <button class="carousel-nav" type="button" onclick="scrollCarousel('glass-track', -1)" aria-label="Previous glass products">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
       </button>
 
-      <div id="glass-track" class="carousel-track" style="flex: 1;">
+      <div id="glass-track" class="carousel-track">
         {glassProducts.map((product) => (
-          <div class={`product-card glass-item ${product.category}`} data-category={product.category}>
-            <img src={product.image} alt={product.name} loading="lazy" />
-            <div class="product-card-content">
-              <h3 style="font-size: 1.25rem; margin-bottom: 1rem; letter-spacing: 0.15em;">{product.name}</h3>
-              <p style="font-size: 0.875rem; color: #8a7968;">{product.type}</p>
+          <article class={`product-card glass-item ${product.category}`} data-category={product.category}>
+            <div class="product-media">
+              <img src={product.image} alt={`${product.name} decorative glass`} loading="lazy" />
             </div>
-          </div>
+            <div class="product-card-content">
+              <h3 class="product-name">{product.name}</h3>
+              <p class="glass-type">{product.type}</p>
+            </div>
+          </article>
         ))}
       </div>
 
-      <button class="carousel-nav" onclick="scrollCarousel('glass-track', 1)" aria-label="Next">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <button class="carousel-nav" type="button" onclick="scrollCarousel('glass-track', 1)" aria-label="Next glass products">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
       </button>
     </div>
   </div>
 </section>
 
 <script>
-  const filterBtns = document.querySelectorAll('#glass-filters .filter-tab');
-  const glassItems = document.querySelectorAll('.glass-item');
+  const filterBtns = document.querySelectorAll<HTMLButtonElement>('#glass-filters .filter-tab');
+  const glassItems = document.querySelectorAll<HTMLElement>('.glass-item');
 
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -62,11 +62,7 @@ const glassProducts = [
 
       const filter = btn.getAttribute('data-filter');
       glassItems.forEach(item => {
-        if (filter === 'all' || item.getAttribute('data-category') === filter) {
-          (item as HTMLElement).style.display = 'block';
-        } else {
-          (item as HTMLElement).style.display = 'none';
-        }
+        item.style.display = (filter === 'all' || item.getAttribute('data-category') === filter) ? 'block' : 'none';
       });
     });
   });

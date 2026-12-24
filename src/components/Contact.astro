@@ -1,87 +1,88 @@
-<section id="contact" style="padding: 5rem 0;">
+<section id="contact" class="section section-cream">
   <div class="fw-container">
-    <div style="text-align: center; margin-bottom: 4rem;" class="fade-in">
-      <h2 class="section-title" style="margin-bottom: 1.5rem;">Get in Touch</h2>
-      <p style="font-size: 0.95rem; color: #8a7968;">Let us help you frame the life you desire</p>
+    <div class="section-head">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-sub">Let us help you frame the life you desire.</p>
     </div>
 
-    <div class="fade-in contact-grid">
+    <div class="contact-grid">
       <div>
-        <form id="contact-form">
-          <div style="margin-bottom: 2rem;">
-            <label style="display: block; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Full Name</label>
-            <input type="text" class="form-input" required />
+        <form id="contact-form" novalidate>
+          <div class="form-field">
+            <label class="form-label" for="contact-name">Full name</label>
+            <input class="form-input" id="contact-name" name="name" type="text" autocomplete="name" required />
           </div>
-          <div style="margin-bottom: 2rem;">
-            <label style="display: block; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Email Address</label>
-            <input type="email" class="form-input" required />
+          <div class="form-field">
+            <label class="form-label" for="contact-email">Email address</label>
+            <input class="form-input" id="contact-email" name="email" type="email" autocomplete="email" required />
           </div>
-          <div style="margin-bottom: 2rem;">
-            <label style="display: block; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Phone Number</label>
-            <input type="tel" class="form-input" required />
+          <div class="form-field">
+            <label class="form-label" for="contact-phone">Phone number</label>
+            <input class="form-input" id="contact-phone" name="phone" type="tel" autocomplete="tel" required />
           </div>
-          <div style="margin-bottom: 2rem;">
-            <label style="display: block; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Message</label>
-            <textarea class="form-input" rows="5" style="min-height: 150px; resize: vertical;" required></textarea>
+          <div class="form-field">
+            <label class="form-label" for="contact-message">Message</label>
+            <textarea class="form-input" id="contact-message" name="message" rows="5" required></textarea>
           </div>
-          <button type="submit" class="btn-submit">Send Message</button>
+          <button type="submit" class="btn btn-dark" style="width: 100%;">Send message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
 
       <div>
-        <div class="contact-info-item">
-          <h4 style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Visit Our Showroom</h4>
-          <p style="font-size: 0.95rem; line-height: 1.8;">267-268 Classic Tower, New Aatish Market<br />opposite Sunny Mart, Gopalpura Bypass<br />Jaipur 302020</p>
+        <div class="contact-item">
+          <h4 class="contact-label">Visit our showroom</h4>
+          <p class="contact-value">267-268 Classic Tower, New Aatish Market<br />opposite Sunny Mart, Gopalpura Bypass<br />Jaipur 302020</p>
         </div>
 
-        <div class="contact-info-item">
-          <h4 style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Call Us</h4>
-          <p style="font-size: 0.95rem; line-height: 1.8;">+91 92430 38575</p>
+        <div class="contact-item">
+          <h4 class="contact-label">Call us</h4>
+          <p class="contact-value"><a class="contact-link" href="tel:+919243038575">+91 92430 38575</a></p>
         </div>
 
-        <div class="contact-info-item">
-          <h4 style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Email Us</h4>
-          <p style="font-size: 0.95rem;">fensterbauwindoors@gmail.com</p>
+        <div class="contact-item">
+          <h4 class="contact-label">Email us</h4>
+          <p class="contact-value"><a class="contact-link" href="mailto:fensterbauwindoors@gmail.com">fensterbauwindoors@gmail.com</a></p>
         </div>
 
-        <div style="padding-bottom: 0;">
-          <h4 style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #8a7968; margin-bottom: 0.75rem;">Website</h4>
-          <p style="font-size: 0.95rem;">fensterbauwindoors.com</p>
+        <div class="contact-item" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
+          <h4 class="contact-label">Website</h4>
+          <p class="contact-value">fensterbauwindoors.com</p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:+919243038575" class="btn btn-outline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call now
+          </a>
+          <a href="mailto:fensterbauwindoors@gmail.com" class="btn btn-outline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email us
+          </a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<style>
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6rem;
-  }
-
-  .contact-info-item {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid rgba(61, 48, 38, 0.1);
-  }
-
-  .contact-info-item:last-of-type {
-    border-bottom: none;
-  }
-
-  @media (max-width: 1024px) {
-    .contact-grid {
-      grid-template-columns: 1fr;
-      gap: 3rem;
-    }
-  }
-</style>
-
 <script>
-  document.getElementById('contact-form')?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    alert('Thank you for your interest. We will contact you shortly.');
-    (e.target as HTMLFormElement).reset();
+  const form = document.getElementById('contact-form') as HTMLFormElement | null;
+  const status = document.getElementById('form-status');
+
+  form?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const name = String(data.get('name') ?? '').trim();
+    const email = String(data.get('email') ?? '').trim();
+    const phone = String(data.get('phone') ?? '').trim();
+    const message = String(data.get('message') ?? '').trim();
+
+    const subject = encodeURIComponent(`Website enquiry from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\n${message}`);
+    window.location.href = `mailto:fensterbauwindoors@gmail.com?subject=${subject}&body=${body}`;
+
+    if (status) {
+      status.textContent = 'Your email app is opening with your message ready to send.';
+    }
   });
 </script>

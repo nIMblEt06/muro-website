@@ -7,26 +7,26 @@ const stats = [
 ];
 ---
 
-<section id="about" style="padding: 5rem 0;">
+<section id="about" class="section section-cream">
   <div class="fw-container">
-    <div style="text-align: center; margin-bottom: 5rem;" class="fade-in">
-      <h2 class="section-title" style="margin-bottom: 1.5rem;">About Fensterbau Windoors</h2>
-      <p style="font-size: 1.1rem; line-height: 2; color: #8a7968; max-width: 800px; margin: 0 auto;">
+    <div class="section-head" style="margin-bottom: 0;">
+      <h2 class="section-title">About Fensterbau Windoors</h2>
+      <p class="about-lead" style="margin-top: 1.5rem;">
         Fensterbau Windoors, a distinguished division of Team Classic and Vartmaa, represents the pinnacle of engineered craftsmanship in luxury outdoor living solutions. Our commitment to innovation, quality, and design excellence has established us as leaders in premium aluminium architectural systems.
       </p>
     </div>
 
-    <div class="fade-in stats-grid">
+    <div class="stats-grid">
       {stats.map((stat) => (
         <div class="stat-card">
           <div class="stat-number">{stat.number}</div>
-          <p style="font-size: 0.875rem; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 1rem; color: #8a7968;">{stat.label}</p>
+          <p class="stat-label">{stat.label}</p>
         </div>
       ))}
     </div>
 
-    <div class="fade-in" style="margin-top: 5rem; text-align: center;">
-      <h3 style="font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #b89b64; margin-bottom: 2.5rem;">Awards &amp; Recognition</h3>
+    <div class="awards">
+      <h3 class="awards-title">Awards &amp; Recognition</h3>
       <div class="awards-grid">
         <figure class="award-card">
           <img src="/assets/images/awards/justdial-users-choice-2026.jpeg" alt="Justdial Users' Choice 2026 award for Fensterbau Windoors" loading="lazy" />
@@ -40,51 +40,3 @@ const stats = [
     </div>
   </div>
 </section>
-
-<style>
-  .stats-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 4rem;
-  }
-
-  @media (max-width: 1024px) {
-    .stats-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-
-  @media (max-width: 768px) {
-    .stats-grid {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-  }
-
-  .awards-grid {
-    display: flex;
-    justify-content: center;
-    gap: 3rem;
-    flex-wrap: wrap;
-  }
-
-  .award-card {
-    margin: 0;
-    flex: 0 1 320px;
-  }
-
-  .award-card img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border: 1px solid #b89b64;
-  }
-
-  .award-card figcaption {
-    margin-top: 1rem;
-    font-size: 0.75rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: #8a7968;
-  }
-</style>
